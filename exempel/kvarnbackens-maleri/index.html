@@ -36,16 +36,18 @@ nav a{font-size:20px;font-weight:600;text-decoration:none}
 .link{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:700;font-size:21px}
 nav .btn{min-height:44px;padding:0 18px;font-size:19px}
 .hero{padding:32px 0 88px}
-.hero h1{font-size:clamp(44px,6.4vw,84px);line-height:1.02;max-width:18ch}
+.hero h1{font-size:clamp(42px,5.4vw,72px);line-height:1.04;max-width:18ch}
 .hero p{margin-top:20px;max-width:52ch;font-size:19px}
 .facts{margin-top:14px;font-weight:600}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:28px}
 section h2{font-size:clamp(34px,4.4vw,52px);line-height:1.1}
 .jobs{padding:88px 0}
 .jobs .lead{margin-top:10px;max-width:58ch}
-.joblist{list-style:none;margin-top:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 48px}
-.joblist li{display:grid;grid-template-columns:96px 1fr;gap:20px;align-items:start}
-.swatch{width:96px;height:96px}
+.joblist{list-style:none;margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 32px}
+.joblist li{display:flex;flex-direction:column;gap:8px}
+.joblist img{display:block;width:100%;height:auto;aspect-ratio:4 / 3;object-fit:cover;margin-bottom:8px}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center}
+.hero-img{display:block;width:100%;height:auto;aspect-ratio:1 / 1;object-fit:cover}
 .joblist h3{font-size:26px;line-height:1.2}
 .joblist p{margin-top:4px}
 .how{background:var(--stone);padding:88px 0}
@@ -71,8 +73,7 @@ footer a{color:#FFFFFF}
  nav a:not(.btn){display:none}
  .hero{padding-top:8px}
  .joblist,.how .grid,.quote .wrap,form{grid-template-columns:1fr}
- .joblist li{grid-template-columns:72px 1fr}
- .swatch{width:72px;height:72px}
+ .hero-grid{grid-template-columns:1fr}.hero-img{aspect-ratio:4 / 3}
  .actions .btn,form .btn{width:100%}
 }
 @media (max-width:400px){.brand{font-size:23px}nav .btn{padding:0 12px;font-size:18px}header .wrap{gap:12px}}
@@ -81,7 +82,7 @@ footer a{color:#FFFFFF}
 </head>
 <body>
 <a class="skip" href="#main">Hoppa till innehållet</a>
-<div class="demo">Exempelsida gjord av Anton Bjerke. Målerifirman är påhittad. <a href="../../">Till antonbjerke.se</a></div>
+<div class="demo">Exempelsida gjord av Anton Bjerke. Målerifirman är påhittad och bilderna är exempelbilder. <a href="../../">Till antonbjerke.se</a></div>
 <div class="top">
  <header>
   <div class="wrap">
@@ -94,7 +95,8 @@ footer a{color:#FFFFFF}
   </div>
  </header>
  <section class="hero">
-  <div class="wrap">
+  <div class="wrap hero-grid">
+   <div>
    <h1>Målare för villor och bostadsrätter i Mjölby, Motala och Linköping</h1>
    <p>Fasader, fönster, tak och invändigt. Vi kommer hem till er, tittar på jobbet och lämnar ett fast pris.</p>
    <p class="facts">F-skatt och ansvarsförsäkring. Rotavdraget dras direkt på fakturan.</p>
@@ -102,6 +104,8 @@ footer a{color:#FFFFFF}
     <a class="btn primary" href="#offert">Begär offert</a>
     <a class="link" href="tel:+46701740607">Ring 070-174 06 07</a>
    </div>
+   </div>
+   <img class="hero-img" src="img/rollning.webp" alt="Målare rollar en vägg från en byggnadsställning" width="900" height="945">
   </div>
  </section>
 </div>
@@ -109,12 +113,11 @@ footer a{color:#FFFFFF}
  <section class="jobs" id="jobb">
   <div class="wrap">
    <h2>Tidigare jobb</h2>
-   <p class="lead">Här visas bilder från era riktiga jobb. Färgrutan visar kulören vi använde.</p>
+   <p class="lead">Här visas bilder från era riktiga jobb, så kunden ser vad ni gör innan de ringer.</p>
    <ul class="joblist">
-    <li><span class="swatch" style="background:#8E2B1F" aria-hidden="true"></span><div><h3>Fasad, villa i Mjölby</h3><p>Slamfärg i rött, två strykningar. Fönsterfoder i vitt.</p></div></li>
-    <li><span class="swatch" style="background:#D9D3C3" aria-hidden="true"></span><div><h3>Fönster, 1930-talshus i Motala</h3><p>Tolv fönster skrapade, kittade och målade med linoljefärg.</p></div></li>
-    <li><span class="swatch" style="background:#5E7466" aria-hidden="true"></span><div><h3>Kök och hall, bostadsrätt i Linköping</h3><p>Spackling, väggar och snickerier. Klart på fyra dagar.</p></div></li>
-    <li><span class="swatch" style="background:#2E3A4B" aria-hidden="true"></span><div><h3>Staket och garage, Skänninge</h3><p>Tvätt, grundning och två strykningar täckande färg.</p></div></li>
+    <li><img src="img/fasad.webp" alt="Rödmålad villa med vita knutar och veranda" width="900" height="945" loading="lazy"><h3>Fasad, villa i Mjölby</h3><p>Slamfärg i rött, två strykningar. Fönsterfoder och veranda i vitt.</p></li>
+    <li><img src="img/sovrum.webp" alt="Sovrum med nymålade gröna väggar" width="1100" height="734" loading="lazy"><h3>Sovrum och hall, bostadsrätt i Linköping</h3><p>Spackling, väggar och snickerier. Klart på fyra dagar.</p></li>
+    <li><img src="img/staket.webp" alt="Röda hus och uthus bakom ett staket" width="1100" height="726" loading="lazy"><h3>Uthus och staket, Skänninge</h3><p>Tvätt, grundning och två strykningar täckande färg.</p></li>
    </ul>
   </div>
  </section>

@@ -39,11 +39,9 @@ nav .btn{min-height:44px;padding:0 16px;font-size:15px}
 .hero p{margin-top:20px;max-width:46ch;font-size:19px}
 .today-line{margin-top:16px;font-weight:600;font-variant-numeric:tabular-nums}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:28px}
-.art svg{width:100%;height:auto;display:block}
-.steam path{animation:rise 2.4s ease-out 1 both}
-.steam path:nth-child(2){animation-delay:.25s}.steam path:nth-child(3){animation-delay:.5s}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.steam path{animation:none}}
+.art img{display:block;width:100%;height:auto;aspect-ratio:4 / 3;object-fit:cover}
+.photos{margin-top:40px;display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.photos img{display:block;width:100%;height:340px;object-fit:cover}
 .breads{background:var(--flour);padding:80px 0}
 .breads h2,.visit h2{font-size:clamp(30px,4vw,44px);line-height:1.15}
 .breads .lead{margin-top:10px;max-width:56ch}
@@ -65,7 +63,7 @@ footer a{color:#FFFFFF}
 @media (max-width:820px){
  nav a:not(.btn){display:none}
  .hero .wrap{grid-template-columns:1fr;gap:24px;padding-top:8px}
- .art{max-width:300px}
+ .photos{grid-template-columns:1fr}.photos img{height:240px}
  .breads ul,.visit .wrap{grid-template-columns:1fr}
  .actions .btn.primary{width:100%}
 }
@@ -74,7 +72,7 @@ footer a{color:#FFFFFF}
 </head>
 <body>
 <a class="skip" href="#main">Hoppa till innehållet</a>
-<div class="demo">Exempelsida gjord av Anton Bjerke. Bageriet är påhittat. <a href="../../">Till antonbjerke.se</a></div>
+<div class="demo">Exempelsida gjord av Anton Bjerke. Bageriet är påhittat och bilderna är exempelbilder. <a href="../../">Till antonbjerke.se</a></div>
 <header>
  <div class="wrap">
   <a class="brand" href="#main">Vreta Bröd</a>
@@ -97,21 +95,7 @@ footer a{color:#FFFFFF}
      <a class="btn plain" href="#brod">Se dagens bröd</a>
     </div>
    </div>
-   <div class="art" aria-hidden="true">
-    <svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
-     <rect x="0" y="0" width="400" height="320" fill="#EEF1FA"/>
-     <g class="steam" fill="none" stroke="#2B47B0" stroke-width="10" stroke-linecap="round">
-      <path d="M150 105 C130 80 170 65 150 35"/>
-      <path d="M200 95 C180 70 220 55 200 22"/>
-      <path d="M250 105 C230 80 270 65 250 35"/>
-     </g>
-     <path d="M60 245 C60 165 120 135 200 135 C280 135 340 165 340 245 Z" fill="#F6CF4A"/>
-     <path d="M60 245 H340 V262 C340 274 330 284 318 284 H82 C70 284 60 274 60 262 Z" fill="#9A5426"/>
-     <g fill="none" stroke="#9A5426" stroke-width="9" stroke-linecap="round">
-      <path d="M125 195 L160 163"/><path d="M180 200 L215 165"/><path d="M235 200 L270 167"/>
-     </g>
-    </svg>
-   </div>
+   <div class="art"><img src="img/brod.webp" alt="Surdegsbröd på ett galler i bageriet" width="1400" height="928"></div>
   </div>
  </section>
 
@@ -119,6 +103,10 @@ footer a{color:#FFFFFF}
   <div class="wrap">
    <h2>Dagens bröd</h2>
    <p class="lead">Klockslaget visar när brödet kommer ut ur ugnen. Det som tar slut tar slut.</p>
+   <div class="photos">
+    <img src="img/bullar-disk.webp" alt="Kanelbullar och kardemummabullar i disken" width="1100" height="786" loading="lazy">
+    <img src="img/bullar.webp" alt="Nybakade kanelbullar på en plåt" width="700" height="597" loading="lazy">
+   </div>
    <ul>
     <li><h3>Rågsurdeg med solros</h3><span class="price">65 kr</span><p>Mörk och saftig, håller en hel vecka. Bakad på råg från Östergötland.</p><span class="when">Ur ugnen kl 07.00</span></li>
     <li><h3>Vetesurdeg</h3><span class="price">60 kr</span><p>Vårt vardagsbröd. Krispig skorpa, luftig inuti.</p><span class="when">Ur ugnen kl 07.30</span></li>
