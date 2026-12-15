@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Websites for small businesses in Linköping and Östergötland</title>
-<meta name="description" content="Simple websites at a fair price for small businesses in Linköping and Östergötland. Free sketch first.">
+<meta name="description" content="Mobile-friendly websites for small businesses in Linköping and Östergötland. From SEK 2,995. Free sketch, no obligation to buy.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://antonbjerke.se/en/">
 <link rel="alternate" hreflang="sv" href="https://antonbjerke.se/">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://antonbjerke.se/en/">
 <meta property="og:title" content="Websites for small businesses in Linköping and Östergötland">
-<meta property="og:description" content="Simple websites at a fair price. Free sketch first.">
+<meta property="og:description" content="Mobile-friendly websites from SEK 2,995. Free sketch, no obligation to buy.">
 <meta property="og:image" content="https://antonbjerke.se/assets/img/og.jpg">
 <link rel="preload" href="../assets/fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -25,13 +25,13 @@ html{scroll-padding-top:16px}
 body{background:var(--bg);color:var(--text);font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.6;-webkit-text-size-adjust:100%}
 a{color:var(--green)}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
-#kontakt :focus-visible{outline-color:#FFFFFF}
-h1,h2,h3,.btn{font-family:"Archivo",Arial,sans-serif;letter-spacing:0;text-wrap:balance}
+#sketch :focus-visible{outline-color:#FFFFFF}
+h1,h2,h3,.btn,label,.price{font-family:"Archivo",Arial,sans-serif;letter-spacing:0;text-wrap:balance}
 p{text-wrap:pretty}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--bg);padding:8px 12px;z-index:9}
 .wrap{max-width:1200px;margin:0 auto;padding:0 20px}
 header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:24px;padding-bottom:24px}
-nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}
 nav a,.lang{font-size:17px;text-decoration:none;color:var(--text);min-height:44px;display:inline-flex;align-items:center}
 .lang{color:var(--green);font-weight:600;text-decoration:underline}
 @media (hover:hover){nav a:hover{color:var(--green);text-decoration:underline}}
@@ -39,49 +39,84 @@ nav a,.lang{font-size:17px;text-decoration:none;color:var(--text);min-height:44p
 .hero h1{font-weight:800;font-size:clamp(40px,5.2vw,64px);line-height:1.06;color:var(--green);max-width:20ch}
 .hero .intro{margin-top:24px;max-width:58ch;font-size:19px}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:32px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:600;font-size:18px;text-decoration:none;border-radius:4px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;transition:transform .15s ease-out,background-color .15s ease-out}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:600;font-size:18px;text-decoration:none;border:0;border-radius:4px;cursor:pointer;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;transition:transform .15s ease-out,background-color .15s ease-out}
 .btn:active{transform:scale(.97)}
 .btn.primary{background:var(--green);color:#FFFFFF}
 @media (hover:hover){.btn.primary:hover{background:var(--greenhover)}}
 .textlink{font-size:18px;font-weight:600}
 .hero .note{margin-top:24px;font-size:17px;color:var(--muted)}
 section h2{font-weight:800;font-size:clamp(30px,3.6vw,44px);line-height:1.15;color:var(--green)}
-.examples{background:var(--sage);padding:88px 0}
-.examples .lead{margin-top:12px;max-width:62ch}
+section h3{font-weight:700;font-size:21px;line-height:1.25}
+.lead{margin-top:12px;max-width:62ch}
+.band{padding:88px 0}
+.sage{background:var(--sage)}
 .grid3{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.grid2{margin-top:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px}
 .example{display:flex;flex-direction:column;gap:12px}
 .example img{display:block;width:100%;height:auto;aspect-ratio:4 / 3;object-fit:cover;object-position:top}
-.example a.shot{display:block;transition:transform .2s ease-out}
+.example a.shot{display:block;margin-top:8px;transition:transform .2s ease-out}
 @media (hover:hover){.example a.shot:hover{transform:translateY(-3px)}}
-.example h3{font-weight:700;font-size:21px;line-height:1.25}
-.example a.shot{margin-top:8px}
-.example p{font-size:17px}
-.example .textlink{font-size:17px}
-.steps{padding:88px 0}
-.steps .grid3{gap:40px}
-.steps h3{font-weight:700;font-size:22px;line-height:1.25}
-.steps p{margin-top:10px}
-#kontakt{background:var(--green);color:#FFFFFF;padding:88px 0}
-#kontakt .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:40px 48px}
-#kontakt img{width:195px;height:260px;flex:0 0 auto;display:block}
-#kontakt .text{flex:999 1 420px;min-width:0}
-#kontakt h2{color:#FFFFFF;max-width:20ch}
-#kontakt p{margin-top:20px;max-width:55ch;color:var(--ongreen)}
-#kontakt .actions{margin-top:28px}
-#kontakt .btn.primary{background:#FFFFFF;color:var(--green)}
-@media (hover:hover){#kontakt .btn.primary:hover{background:var(--sage)}}
-#kontakt .textlink{color:#FFFFFF}
-@media (min-width:901px){.examples .grid3{row-gap:0}.example{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:12px}}
-@media (max-width:900px){.grid3{grid-template-columns:1fr}.examples .grid3{gap:64px}}
+.example p,.example .textlink{font-size:17px}
+.item p,.step p{margin-top:8px}
+.google{margin-top:56px;max-width:66ch}
+.google p{margin-top:12px}
+.plans{margin-top:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.plan{background:#FFFFFF;padding:32px}
+.plan .price{margin-top:12px;font-weight:800;font-size:32px;line-height:1.1;color:var(--green);font-variant-numeric:tabular-nums}
+.plan .was{margin-top:6px;font-size:16px;color:var(--muted)}
+.plan .fits{margin-top:12px;font-size:17px;color:var(--muted)}
+.plan ul{margin-top:16px;padding-left:20px}
+.plan li{margin-top:6px}
+.plan.drift{grid-column:1 / -1}
+.plan.drift .grid2{margin-top:16px;gap:16px 56px}
+.totals{margin-top:48px}
+.totals table{margin-top:16px;width:100%;max-width:760px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.totals th,.totals td{text-align:left;padding:10px 16px 10px 0;vertical-align:top}
+.totals th{font-family:"Archivo",Arial,sans-serif;font-weight:700;font-size:16px}
+.totals td.num,.totals th.num{text-align:right;padding-right:0;white-space:nowrap}
+.totals tbody tr:nth-child(odd){background:#FFFFFF}
+.totals tbody td:first-child{padding-left:16px}
+.totals thead th:first-child{padding-left:16px}
+.totals tbody td.num{padding-right:16px}
+.totals thead th.num{padding-right:16px}
+.small{margin-top:12px;font-size:16px;color:var(--muted)}
+.about{display:flex;flex-wrap:wrap;align-items:flex-start;gap:40px 56px}
+.about img{width:240px;height:320px;flex:0 0 auto;display:block}
+.about .text{flex:999 1 460px;min-width:0;max-width:66ch}
+.about .text p{margin-top:16px}
+#sketch{background:var(--green);color:#FFFFFF}
+#sketch .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px 64px}
+#sketch h2{color:#FFFFFF}
+#sketch .intro p{margin-top:16px;color:var(--ongreen)}
+#sketch .intro p strong{color:#FFFFFF;font-weight:600}
+#sketch .intro a{color:#FFFFFF}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1 / -1}
+label{font-size:16px;font-weight:600;color:#FFFFFF}
+input,textarea,select{font:inherit;font-size:17px;color:var(--text);background:#FFFFFF;border:0;border-radius:4px;padding:12px 14px;width:100%}
+textarea{min-height:130px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+#sketch .btn.primary{background:#FFFFFF;color:var(--green)}
+@media (hover:hover){#sketch .btn.primary:hover{background:var(--sage)}}
+.formnote{grid-column:1 / -1;font-size:15px;color:var(--ongreen)}
+@media (min-width:901px){#exempel .grid3{row-gap:0}.example{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:12px}}
+@media (max-width:900px){.grid3,.grid2,.plans,#sketch .wrap{grid-template-columns:1fr}#exempel .grid3{gap:64px}}
 @media (max-width:560px){
  .hero{padding-top:16px;padding-bottom:72px}
- .hero .actions .btn{width:100%}
- .examples,.steps,#kontakt{padding:72px 0}
- #kontakt .actions .btn{width:100%}
+ .hero .actions .btn,#sketch .btn{width:100%}
+ .band{padding:72px 0}
+ .plan{padding:24px 20px}
+ form{grid-template-columns:1fr}
+ .totals th,.totals td{font-size:15px;padding-right:8px}
+ .totals th.num{white-space:normal}
+ .totals tbody td:first-child,.totals thead th:first-child{padding-left:10px}
+ .totals tbody td.num,.totals thead th.num{padding-right:10px}
+ .about img{width:180px;height:240px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Anton Bjerke, hemsidor","url":"https://antonbjerke.se/","email":"kontakt@antonbjerke.se","telephone":"+46761027770","areaServed":["Linköping","Östergötland"],"description":"Simple websites for small businesses in Linköping and Östergötland."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Anton Bjerke, hemsidor","url":"https://antonbjerke.se/","email":"kontakt@antonbjerke.se","telephone":"+46761027770","areaServed":["Linköping","Mjölby","Motala","Vadstena","Skänninge","Östergötland"],"priceRange":"From SEK 2,995","description":"Mobile-friendly websites for small businesses in Linköping and Östergötland."}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -89,8 +124,10 @@ section h2{font-weight:800;font-size:clamp(30px,3.6vw,44px);line-height:1.15;col
  <div class="wrap">
   <nav aria-label="Menu">
    <a href="#exempel">Examples</a>
-   <a href="#how-it-works">How it works</a>
-   <a href="#kontakt">Contact</a>
+   <a href="#included">What is included</a>
+   <a href="#prices">Prices</a>
+   <a href="#about">About me</a>
+   <a href="#sketch">Contact</a>
   </nav>
   <a class="lang" href="../" hreflang="sv" lang="sv" aria-label="På svenska">SV</a>
  </div>
@@ -99,16 +136,16 @@ section h2{font-weight:800;font-size:clamp(30px,3.6vw,44px);line-height:1.15;col
  <section class="hero">
   <div class="wrap">
    <h1>Websites for small businesses in Linköping and Östergötland</h1>
-   <p class="intro">My name is Anton Bjerke. I grew up in Linköping and study information systems at Linköping University. I build simple websites at a fair price. They show what your customers are looking for: opening hours, address, menu or prices, and a way to call or book.</p>
+   <p class="intro">My name is Anton Bjerke. I am from Linköping and I build simple, mobile-friendly websites at a fair price. They show what your customers are looking for: opening hours, address, menu or prices, and a way to call or book.</p>
    <div class="actions">
-    <a class="btn primary" href="mailto:kontakt@antonbjerke.se">Email kontakt@antonbjerke.se</a>
-    <a class="textlink" href="tel:+46761027770">Call +46 76 102 77 70</a>
+    <a class="btn primary" href="#sketch">Get a free sketch</a>
+    <a class="textlink" href="mailto:kontakt@antonbjerke.se">Email kontakt@antonbjerke.se</a>
    </div>
-   <p class="note">Free sketch first. Then we find a solution that suits you.</p>
+   <p class="note">From SEK 2,995. The sketch is free with no obligation to buy.</p>
   </div>
  </section>
 
- <section class="examples" id="exempel">
+ <section class="band sage" id="exempel">
   <div class="wrap">
    <h2>What your site could look like</h2>
    <p class="lead">Three made-up businesses, built as real sites. Open them on your phone, that is where most of your customers will see you. The example sites are in Swedish.</p>
@@ -135,37 +172,162 @@ section h2{font-weight:800;font-size:clamp(30px,3.6vw,44px);line-height:1.15;col
   </div>
  </section>
 
- <section class="steps" id="how-it-works">
+ <section class="band" id="included">
+  <div class="wrap">
+   <h2>Included in every website</h2>
+   <div class="grid2">
+    <div class="item">
+     <h3>Mobile-friendly</h3>
+     <p>The site is built for phones first, since that is where most people search. It works just as well on computers and tablets.</p>
+    </div>
+    <div class="item">
+     <h3>Your own domain</h3>
+     <p>Your own address, for example yourbusiness.se. I register it in your name, or connect a domain you already have. The domain is included in hosting.</p>
+    </div>
+    <div class="item">
+     <h3>Contact form</h3>
+     <p>Customers can send a question or request straight from the site, and it lands in your inbox.</p>
+    </div>
+    <div class="item">
+     <h3>Basic SEO and Google</h3>
+     <p>Clear headings, descriptions and business details that Google understands. I make sure Google finds and indexes the site.</p>
+    </div>
+    <div class="item">
+     <h3>Call, book and find you</h3>
+     <p>A phone number people can tap, a map, opening hours and a link to your booking if you have one.</p>
+    </div>
+    <div class="item">
+     <h3>You own everything</h3>
+     <p>The domain and the site are yours. If you stop hosting with me, you take all the files with you.</p>
+    </div>
+   </div>
+   <div class="google">
+    <h3>About Google: being found and ranking at the top are two different things</h3>
+    <p>Indexing means Google knows about your site and can show it when someone searches for your business name. I take care of that for every site.</p>
+    <p>Where you end up when someone searches for something like "hairdresser Linköping" depends on much more: competitors, reviews, how long the site has existed and your Google Business Profile. Nobody can promise a top position, and neither do I. What I promise is a site built so that Google understands it.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="band sage" id="prices">
+  <div class="wrap">
+   <h2>Prices</h2>
+   <p class="lead">You pay once for the site to be built. After that you pay for hosting for as long as you want it. All prices exclude VAT.</p>
+   <div class="plans">
+    <div class="plan">
+     <h3>Start</h3>
+     <p class="price">SEK 2,995</p>
+     <p class="was">Introductory price until the end of February 2027. Regular price SEK 3,995. One-time payment.</p>
+     <ul>
+      <li>One page with everything important</li>
+      <li>Opening hours, address and map</li>
+      <li>Menu, prices or services</li>
+      <li>Call, book and contact form</li>
+      <li>Mobile-friendly, basic SEO and Google indexing</li>
+     </ul>
+     <p class="fits">Suits salons, cafés, shops and restaurants.</p>
+    </div>
+    <div class="plan">
+     <h3>Plus</h3>
+     <p class="price">SEK 6,995</p>
+     <p class="was">One-time payment.</p>
+     <ul>
+      <li>Everything in Start</li>
+      <li>Up to five pages</li>
+      <li>Photo gallery, for example past jobs</li>
+      <li>Contact form or quote form</li>
+     </ul>
+     <p class="fits">Suits tradespeople, workshops and businesses with a lot to show.</p>
+    </div>
+    <div class="plan drift">
+     <h3>Hosting: SEK 199 a month or SEK 2,388 a year</h3>
+     <p class="was">Ongoing fee. No minimum term.</p>
+     <div class="grid2">
+      <div>
+       <p><strong>What hosting means.</strong> A website has to live on a server that runs around the clock, and the domain has to be renewed every year. I take care of that, so the site always works and stays secure. You do not have to think about anything technical.</p>
+      </div>
+      <div>
+       <p><strong>What is included:</strong> web hosting, domain, security and up to 30 minutes of changes a month, for example new opening hours, prices or a new photo. Bigger changes cost SEK 450 an hour, and you always know the price beforehand.</p>
+      </div>
+      <div>
+       <p><strong>Pay the way you want:</strong> SEK 199 a month, or SEK 2,388 for a year at a time.</p>
+      </div>
+      <div>
+       <p><strong>Cancellation:</strong> no minimum term. If you cancel, it applies from the next month, or from the next year if you pay yearly.</p>
+      </div>
+     </div>
+    </div>
+   </div>
+   <div class="totals">
+    <h3>What it costs in total</h3>
+    <table>
+     <thead><tr><th scope="col">Package</th><th scope="col" class="num">First year</th><th scope="col" class="num">Following years</th></tr></thead>
+     <tbody>
+      <tr><td>Start with hosting<br><span class="small">SEK 2,995 + 2,388</span></td><td class="num">SEK 5,383</td><td class="num">SEK 2,388</td></tr>
+      <tr><td>Plus with hosting<br><span class="small">SEK 6,995 + 2,388</span></td><td class="num">SEK 9,383</td><td class="num">SEK 2,388</td></tr>
+     </tbody>
+    </table>
+    <p class="small">Excluding VAT. Including VAT the first year is SEK 6,729 for Start and SEK 11,729 for Plus. There are no other fees.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="band" id="about">
+  <div class="wrap about">
+   <img src="../assets/img/anton.jpg" alt="Anton Bjerke" width="240" height="320" loading="lazy">
+   <div class="text">
+    <h2>About me</h2>
+    <p>My name is Anton Bjerke. I am from Linköping and study information systems at Linköping University, graduating in the summer of 2027. Information systems is about how businesses can use IT in a simple and sensible way, which is exactly what I do here.</p>
+    <p>I build websites for small businesses because many of them have customers looking for them on Google every day, but no site, or an old one that does not work on phones. An agency is often expensive. I would rather build many good sites at a fair price than a few expensive ones.</p>
+    <p>You deal directly with me the whole way, from the first sketch to changes years later. No salespeople and no support desk: I build your site and I answer when you get in touch.</p>
+    <p>I live in central Linköping and work with businesses across Östergötland, including Linköping, Mjölby, Motala, Vadstena and Skänninge.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="band sage" id="how-it-works">
   <div class="wrap">
    <h2>How it works</h2>
    <div class="grid3">
-    <div>
+    <div class="step">
      <h3>You get in touch</h3>
-     <p>Email or call. Tell me what you do and what customers ask about most.</p>
+     <p>Fill in the form, email or call. Tell me what you do and what customers ask about most.</p>
     </div>
-    <div>
+    <div class="step">
      <h3>You get a free sketch</h3>
-     <p>I make a proposal for how your site could look. Then you decide if you want to go ahead.</p>
+     <p>I make a proposal for how your site could look. The sketch is free with no obligation to buy. If you do not like it, you walk away without paying anything.</p>
     </div>
-    <div>
+    <div class="step">
      <h3>Your site goes live</h3>
-     <p>I put the site on your domain and make sure it shows up on Google. You own both the domain and the site, and I make changes when you need them.</p>
+     <p>If you say yes, I finish the site, put it on your domain and make sure Google finds it. I make changes when you need them.</p>
     </div>
    </div>
   </div>
  </section>
 
- <section id="kontakt">
+ <section class="band" id="sketch">
   <div class="wrap">
-   <img src="../assets/img/anton.jpg" alt="Anton Bjerke" width="195" height="260" loading="lazy">
-   <div class="text">
-    <h2>Want to see what your site could look like?</h2>
-    <p>I make the sketch and build the site myself. Send me the name of your business and I will make a sketch free of charge.</p>
-    <div class="actions">
-     <a class="btn primary" href="mailto:kontakt@antonbjerke.se">Email kontakt@antonbjerke.se</a>
-     <a class="textlink" href="tel:+46761027770">Call +46 76 102 77 70</a>
-    </div>
+   <div class="intro">
+    <h2>Get a free sketch</h2>
+    <p>Tell me a little about your business and I will make a proposal for how your site could look. <strong>The sketch is free with no obligation to buy.</strong></p>
+    <p>Rather email or call? <a href="mailto:kontakt@antonbjerke.se">kontakt@antonbjerke.se</a> or <a href="tel:+46761027770">+46 76 102 77 70</a>.</p>
    </div>
+   <form action="https://formsubmit.co/kontakt@antonbjerke.se" method="POST">
+    <input type="hidden" name="_subject" value="New free sketch request from antonbjerke.se/en">
+    <input type="hidden" name="_next" value="https://antonbjerke.se/en/thanks/">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="field"><label for="foretag">Business name</label><input id="foretag" name="Företag" required autocomplete="organization"></div>
+    <div class="field"><label for="namn">Your name</label><input id="namn" name="Namn" required autocomplete="name"></div>
+    <div class="field"><label for="epost">Email</label><input id="epost" name="email" type="email" required autocomplete="email"></div>
+    <div class="field"><label for="telefon">Phone (optional)</label><input id="telefon" name="Telefon" type="tel" autocomplete="tel"></div>
+    <div class="field"><label for="hemsida">Current website (optional)</label><input id="hemsida" name="Nuvarande hemsida" inputmode="url" placeholder="yourbusiness.se"></div>
+    <div class="field"><label for="paket">Interested in</label><select id="paket" name="Paket"><option>Not sure yet</option><option>Start</option><option>Plus</option></select></div>
+    <div class="field full"><label for="meddelande">What do you do, and what do you want on the site?</label><textarea id="meddelande" name="Meddelande" required></textarea></div>
+    <div class="field full"><button class="btn primary" type="submit">Send and get a free sketch</button></div>
+    <p class="formnote">Your details are sent to my inbox through the FormSubmit service and are only used to reply to you.</p>
+   </form>
   </div>
  </section>
 </main>
