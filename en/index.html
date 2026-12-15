@@ -114,6 +114,15 @@ textarea{min-height:130px;resize:vertical}
  .totals tbody td.num,.totals thead th.num{padding-right:10px}
  .about img{width:180px;height:240px}
 }
+.hero-bg .credit{display:none}
+@media (min-width:901px){
+.hero-bg{background:#123D2E url("../assets/img/linkoping-domkyrkan-bred.webp") center 35% / cover no-repeat;padding:120px 0 24px}
+.hero-bg .panel{background:var(--green);max-width:640px;margin-left:auto;padding:48px}
+.hero-bg h1{color:#FFFFFF}.hero-bg .intro{color:var(--ongreen)}.hero-bg .note{color:var(--ongreen)}
+.hero-bg .btn.primary{background:#FFFFFF;color:var(--green)}.hero-bg .textlink{color:#FFFFFF}
+.hero-bg :focus-visible{outline-color:#FFFFFF}
+.hero-bg .credit{display:block;margin-top:72px;text-align:right;font-size:13px}.hero-bg .credit a{color:#FFFFFF;background:var(--green);padding:2px 6px}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Anton Bjerke, hemsidor","url":"https://antonbjerke.se/","email":"kontakt@antonbjerke.se","telephone":"+46761027770","areaServed":["Linköping","Mjölby","Motala","Vadstena","Skänninge","Östergötland"],"priceRange":"From SEK 2,995","description":"Mobile-friendly websites for small businesses in Linköping and Östergötland."}</script>
@@ -133,8 +142,9 @@ textarea{min-height:130px;resize:vertical}
  </div>
 </header>
 <main id="main">
- <section class="hero">
+ <section class="hero hero-bg">
   <div class="wrap">
+   <div class="panel">
    <h1>Websites for small businesses in Linköping and Östergötland</h1>
    <p class="intro">My name is Anton Bjerke. I am from Linköping and I build simple, mobile-friendly websites at a fair price. They show what your customers are looking for: opening hours, address, menu or prices, and a way to call or book.</p>
    <div class="actions">
@@ -142,6 +152,8 @@ textarea{min-height:130px;resize:vertical}
     <a class="textlink" href="mailto:kontakt@antonbjerke.se">Email kontakt@antonbjerke.se</a>
    </div>
    <p class="note">From SEK 2,995. The sketch is free with no obligation to buy.</p>
+   </div>
+   <p class="credit"><a href="https://commons.wikimedia.org/wiki/File:Link%C3%B6pings_domkyrka,_den_26_april_2007,_bild_86.jpg">Photo: Västgöten</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p>
   </div>
  </section>
 
