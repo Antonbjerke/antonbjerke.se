@@ -60,6 +60,36 @@ nav .btn{min-height:44px;padding:0 18px;font-size:16px}
 footer{background:var(--ink);color:#FFFFFF;padding:32px 0}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 footer a{color:#FFFFFF}
+.booking{background:var(--rose);color:var(--ink);padding:80px 0}
+.booking h2{font-size:clamp(30px,4vw,44px);line-height:1.15}
+.booking .lead{margin-top:10px;max-width:56ch}
+.bk{margin-top:36px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:start}
+.bk-step{font-family:"Familjen Grotesk",Arial,sans-serif;font-weight:700;font-size:20px;line-height:1.25;margin-bottom:12px}
+.bk-sel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
+.bk-sel label{display:block;font-family:"Familjen Grotesk",Arial,sans-serif;font-weight:600;font-size:16px;margin-bottom:6px}
+.bk-sel select{width:100%;min-height:48px;padding:0 12px;font:inherit;font-size:17px;color:var(--ink);background:#FFFFFF;border:0;border-radius:3px;appearance:auto}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.cal-head .bk-step{margin:0}
+.cal-nav{display:flex;gap:8px}
+.cal-nav button{width:44px;height:44px;border:0;border-radius:3px;background:#FFFFFF;color:var(--wine);font-size:22px;line-height:1;cursor:pointer}
+.cal-nav button:disabled{background:transparent;color:#B9A2A9;cursor:default}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;font-family:"Familjen Grotesk",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.cal .wd{text-align:center;font-size:14px;font-weight:600;color:var(--rosetext);padding-bottom:4px}
+.cal button{height:48px;border:0;border-radius:3px;background:#FFFFFF;color:var(--ink);font:inherit;font-size:17px;font-weight:600;cursor:pointer}
+.cal button:disabled{background:transparent;color:#B9A2A9;font-weight:400;cursor:default}
+.cal button.today{color:var(--wine)}
+.cal button[aria-pressed="true"]{background:var(--wine);color:#FFFFFF}
+@media (hover:hover){.cal button:not(:disabled):not([aria-pressed="true"]):hover,.slots button:not([aria-pressed="true"]):hover{background:#EBCFD6}}
+.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-family:"Familjen Grotesk",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.slots button{min-height:48px;border:0;border-radius:3px;background:#FFFFFF;color:var(--ink);font:inherit;font-size:17px;font-weight:600;cursor:pointer}
+.slots button[aria-pressed="true"]{background:var(--wine);color:#FFFFFF}
+.bk-empty{color:var(--rosetext)}
+.bk-sum{margin-top:28px;background:#FFFFFF;padding:24px}
+.bk-sum p{margin-top:4px}
+.bk-sum .btn{margin-top:16px;width:100%;border:0;cursor:pointer}
+.bk-note{margin-top:14px;font-size:16px;color:var(--rosetext)}
+@media (max-width:820px){.bk{grid-template-columns:1fr;gap:40px}}
+@media (max-width:400px){.bk-sel{grid-template-columns:1fr}.cal{gap:4px}.cal button{height:42px;font-size:16px}}
 @media (max-width:820px){
  nav a:not(.btn){display:none}
  .hero .wrap{grid-template-columns:1fr;gap:32px;padding-top:8px}
@@ -80,7 +110,7 @@ footer a{color:#FFFFFF}
   <nav aria-label="Meny">
    <a href="#priser">Priser</a>
    <a href="#hitta">Hitta hit</a>
-   <a class="btn primary" href="tel:+46701740606">Boka tid</a>
+   <a class="btn primary" href="#boka">Boka tid</a>
   </nav>
  </div>
 </header>
@@ -89,10 +119,10 @@ footer a{color:#FFFFFF}
   <div class="wrap">
    <div>
     <h1>Klippning, färg och slingor mitt i Linköping</h1>
-    <p>Vi är tre frisörer som tar god tid på oss. Ring och boka, eller titta in och se om det finns en ledig stol.</p>
+    <p>Vi är tre frisörer som tar god tid på oss. Boka direkt här på sidan, ring, eller titta in och se om det finns en ledig stol.</p>
     <div class="actions">
-     <a class="btn primary" href="tel:+46701740606">Ring och boka tid</a>
-     <a class="link" href="#priser">Se prislistan</a>
+     <a class="btn primary" href="#boka">Boka tid online</a>
+     <a class="link" href="tel:+46701740606">Ring 070-174 06 06</a>
     </div>
     <div class="card">
      <h2>Klippning från</h2>
@@ -101,6 +131,54 @@ footer a{color:#FFFFFF}
     </div>
    </div>
    <img class="hero-img" src="img/salong.webp" alt="Ljus frisörsalong med stolar och speglar" width="1000" height="1298">
+  </div>
+ </section>
+
+ <section class="booking" id="boka">
+  <div class="wrap">
+   <h2>Boka tid</h2>
+   <p class="lead">Välj behandling och frisör, sedan dag och tid. Du ser bara tider som är lediga.</p>
+   <div class="bk">
+    <div>
+     <div class="bk-sel">
+      <div><label for="bk-tj">Behandling</label>
+       <select id="bk-tj">
+        <option value="Klippning kort hår|45">Klippning kort hår, 45 min</option>
+        <option value="Klippning långt hår|60">Klippning långt hår, 60 min</option>
+        <option value="Herrklippning|30">Herrklippning, 30 min</option>
+        <option value="Barnklippning|30">Barnklippning, 30 min</option>
+        <option value="Bottenfärg|90">Bottenfärg, 90 min</option>
+        <option value="Slingor|120">Slingor, 120 min</option>
+       </select></div>
+      <div><label for="bk-fr">Frisör</label>
+       <select id="bk-fr">
+        <option>Första lediga</option>
+        <option>Emma</option>
+        <option>Sara</option>
+        <option>Jonas</option>
+       </select></div>
+     </div>
+     <div class="cal-head">
+      <p class="bk-step" id="bk-month" aria-live="polite"></p>
+      <div class="cal-nav">
+       <button type="button" id="bk-prev" aria-label="Föregående månad">&#8249;</button>
+       <button type="button" id="bk-next" aria-label="Nästa månad">&#8250;</button>
+      </div>
+     </div>
+     <div class="cal" id="bk-cal"></div>
+     <noscript><p class="bk-empty">Ring 070-174 06 06 för att boka.</p></noscript>
+    </div>
+    <div>
+     <p class="bk-step" id="bk-day">Lediga tider</p>
+     <div id="bk-slots"><p class="bk-empty">Välj en dag i kalendern.</p></div>
+     <div class="bk-sum" id="bk-sum" hidden>
+      <p class="bk-step" id="bk-what"></p>
+      <p id="bk-when"></p>
+      <button type="button" class="btn primary" id="bk-go">Boka tiden</button>
+      <p class="bk-note" id="bk-note" hidden>Det här är en exempelsida, så ingen tid bokas. På en riktig sida kopplas kalendern till salongens bokningssystem, till exempel Bokadirekt.</p>
+     </div>
+    </div>
+   </div>
   </div>
  </section>
 
@@ -161,5 +239,62 @@ footer a{color:#FFFFFF}
   <a href="tel:+46701740606">070-174 06 06</a>
  </div>
 </footer>
+<script>
+(function(){
+ var M=["januari","februari","mars","april","maj","juni","juli","augusti","september","oktober","november","december"];
+ var W=["söndag","måndag","tisdag","onsdag","torsdag","fredag","lördag"];
+ var closed={"12-24":1,"12-25":1,"12-26":1,"12-31":1,"1-1":1,"1-6":1};
+ var now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+ var first=new Date(today.getFullYear(),today.getMonth(),1),view=new Date(first),maxMonths=2;
+ var sel=null,slot=null;
+ var $=function(id){return document.getElementById(id)};
+ var cal=$("bk-cal"),slots=$("bk-slots"),sum=$("bk-sum");
+ function key(d){return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+ function open(d){return d>=today&&d.getDay()!==0&&!closed[(d.getMonth()+1)+"-"+d.getDate()]}
+ function hash(str){var h=2166136261;for(var i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0)/4294967295}
+ function times(d){
+  var tj=$("bk-tj").value.split("|"),len=+tj[1],fr=$("bk-fr").value;
+  var end=d.getDay()===6?14*60:18*60,out=[];
+  for(var t=10*60;t+len<=end;t+=30){
+   if(d.getTime()===today.getTime()&&t<=now.getHours()*60+now.getMinutes()+30)continue;
+   if(hash(key(d)+fr+len+t)<0.45)continue;
+   out.push(("0"+Math.floor(t/60)).slice(-2)+":"+("0"+t%60).slice(-2));
+  }
+  return out;
+ }
+ function drawCal(){
+  $("bk-month").textContent=M[view.getMonth()].charAt(0).toUpperCase()+M[view.getMonth()].slice(1)+" "+view.getFullYear();
+  var mdiff=(view.getFullYear()-first.getFullYear())*12+view.getMonth()-first.getMonth();
+  $("bk-prev").disabled=mdiff<=0;$("bk-next").disabled=mdiff>=maxMonths;
+  var h="";["Mån","Tis","Ons","Tor","Fre","Lör","Sön"].forEach(function(w){h+='<span class="wd" aria-hidden="true">'+w+"</span>"});
+  var start=(view.getDay()+6)%7,days=new Date(view.getFullYear(),view.getMonth()+1,0).getDate();
+  for(var i=0;i<start;i++)h+="<span></span>";
+  for(var n=1;n<=days;n++){
+   var d=new Date(view.getFullYear(),view.getMonth(),n),ok=open(d)&&times(d).length>0;
+   var label=W[d.getDay()]+" "+n+" "+M[d.getMonth()]+(ok?"":", inga lediga tider");
+   h+='<button type="button" data-d="'+n+'" aria-label="'+label+'"'+(ok?"":" disabled")+(sel&&sel.getTime()===d.getTime()?' aria-pressed="true"':' aria-pressed="false"')+(d.getTime()===today.getTime()?' class="today"':"")+">"+n+"</button>";
+  }
+  cal.innerHTML=h;
+ }
+ function drawSlots(){
+  sum.hidden=true;slot=null;
+  if(!sel){$("bk-day").textContent="Lediga tider";slots.innerHTML='<p class="bk-empty">Välj en dag i kalendern.</p>';return}
+  $("bk-day").textContent="Lediga tider "+W[sel.getDay()]+" "+sel.getDate()+" "+M[sel.getMonth()];
+  var t=times(sel);
+  slots.innerHTML=t.length?'<div class="slots">'+t.map(function(x){return '<button type="button" aria-pressed="false">'+x+"</button>"}).join("")+"</div>":'<p class="bk-empty">Inga lediga tider den här dagen.</p>';
+ }
+ cal.addEventListener("click",function(e){var b=e.target.closest("button");if(!b||b.disabled)return;sel=new Date(view.getFullYear(),view.getMonth(),+b.dataset.d);drawCal();drawSlots()});
+ slots.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+  slots.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");slot=b.textContent;
+  var tj=$("bk-tj").value.split("|");$("bk-what").textContent=tj[0];
+  $("bk-when").textContent=W[sel.getDay()].charAt(0).toUpperCase()+W[sel.getDay()].slice(1)+" "+sel.getDate()+" "+M[sel.getMonth()]+" kl. "+slot+", "+tj[1]+" min hos "+($("bk-fr").value==="Första lediga"?"första lediga frisör":$("bk-fr").value)+".";
+  $("bk-note").hidden=true;sum.hidden=false;sum.scrollIntoView({behavior:"smooth",block:"nearest"})});
+ $("bk-go").addEventListener("click",function(){$("bk-note").hidden=false});
+ $("bk-prev").addEventListener("click",function(){view=new Date(view.getFullYear(),view.getMonth()-1,1);drawCal()});
+ $("bk-next").addEventListener("click",function(){view=new Date(view.getFullYear(),view.getMonth()+1,1);drawCal()});
+ ["bk-tj","bk-fr"].forEach(function(id){$(id).addEventListener("change",function(){if(sel&&times(sel).length===0)sel=null;drawCal();drawSlots()})});
+ drawCal();
+})();
+</script>
 </body>
 </html>
