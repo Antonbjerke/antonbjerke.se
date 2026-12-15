@@ -126,6 +126,12 @@ textarea{min-height:130px;resize:vertical}
 .hero-bg .credit{display:block;margin-top:72px;text-align:right;font-size:13px}.hero-bg .credit a{color:#FFFFFF;background:var(--green);padding:2px 6px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.btn.mail{background:var(--sage);color:var(--green)}
+@media (hover:hover){.btn.mail:hover{background:#D5DFD8}}
+@media (min-width:901px){.hero-bg .actions{display:grid;grid-template-columns:1fr;gap:16px}.hero-bg .btn.mail{background:#0A2A1F;color:#FFFFFF}}
+@media (min-width:901px) and (hover:hover){.hero-bg .btn.mail:hover{background:#061D15}}
+@media (min-width:561px) and (max-width:900px){.hero .actions{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:680px}}
+@media (max-width:359px){.btn.mail{padding:0 12px;font-size:16px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Anton Bjerke, hemsidor","url":"https://antonbjerke.se/","email":"kontakt@antonbjerke.se","telephone":"+46761027770","areaServed":["Linköping","Mjölby","Motala","Vadstena","Skänninge","Östergötland"],"priceRange":"Från 2 995 kr","description":"Mobilanpassade hemsidor för små företag i Linköping och Östergötland."}</script>
 </head>
@@ -151,7 +157,7 @@ textarea{min-height:130px;resize:vertical}
    <p class="intro">Jag heter Anton Bjerke, är en Linköpingskille som bygger enkla, mobilanpassade hemsidor till ett rimligt pris. De visar det era kunder letar efter: öppettider, adress, meny eller priser och ett sätt att ringa eller boka.</p>
    <div class="actions">
     <a class="btn primary" href="#skiss">Få en gratis skiss</a>
-    <a class="textlink" href="mailto:kontakt@antonbjerke.se">Mejla kontakt@antonbjerke.se</a>
+    <a class="btn mail" href="mailto:kontakt@antonbjerke.se">Mejla kontakt@antonbjerke.se</a>
    </div>
    <p class="note">Från 2 995 kr. Skissen är gratis och innebär inget köpkrav.</p>
    </div>
