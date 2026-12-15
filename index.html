@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hemsidor för små företag i Linköping och Östergötland</title>
+<meta name="description" content="Enkla hemsidor till ett rimligt pris för små företag i Linköping och Östergötland. Gratis skiss först.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="https://antonbjerke.se/">
+<link rel="alternate" hreflang="sv" href="https://antonbjerke.se/">
+<link rel="alternate" hreflang="en" href="https://antonbjerke.se/en/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://antonbjerke.se/">
+<meta property="og:title" content="Hemsidor för små företag i Linköping och Östergötland">
+<meta property="og:description" content="Enkla hemsidor till ett rimligt pris. Gratis skiss först.">
+<meta property="og:image" content="https://antonbjerke.se/assets/img/og.jpg">
+<link rel="preload" href="assets/fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Archivo";src:url("assets/fonts/Archivo.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/SourceSerif4.woff2") format("woff2");font-weight:200 900;font-display:swap}
+:root{--bg:#FFFFFF;--text:#161616;--green:#123D2E;--greenhover:#0A2A1F;--sage:#E6ECE7;--muted:#3D4A43;--ongreen:#DCE7E0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:16px}
+body{background:var(--bg);color:var(--text);font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+#kontakt :focus-visible{outline-color:#FFFFFF}
+h1,h2,h3,.btn{font-family:"Archivo",Arial,sans-serif;letter-spacing:0;text-wrap:balance}
+p{text-wrap:pretty}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--bg);padding:8px 12px;z-index:9}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:24px;padding-bottom:24px}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+nav a,.lang{font-size:17px;text-decoration:none;color:var(--text);min-height:44px;display:inline-flex;align-items:center}
+.lang{color:var(--green);font-weight:600;text-decoration:underline}
+@media (hover:hover){nav a:hover{color:var(--green);text-decoration:underline}}
+.hero{padding:48px 0 96px}
+.hero h1{font-weight:800;font-size:clamp(40px,5.2vw,64px);line-height:1.06;color:var(--green);max-width:20ch}
+.hero .intro{margin-top:24px;max-width:58ch;font-size:19px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:700;font-size:18px;text-decoration:none;border-radius:4px;transition:transform .15s ease-out,background-color .15s ease-out}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--green);color:#FFFFFF}
+@media (hover:hover){.btn.primary:hover{background:var(--greenhover)}}
+.textlink{font-size:18px;font-weight:600}
+.hero .note{margin-top:24px;font-size:17px;color:var(--muted)}
+section h2{font-weight:800;font-size:clamp(30px,3.6vw,44px);line-height:1.15;color:var(--green)}
+.examples{background:var(--sage);padding:88px 0}
+.examples .lead{margin-top:12px;max-width:62ch}
+.grid3{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.example{display:flex;flex-direction:column;gap:12px}
+.example img{display:block;width:100%;height:auto;aspect-ratio:4 / 3;object-fit:cover;object-position:top}
+.example a.shot{display:block;transition:transform .2s ease-out}
+@media (hover:hover){.example a.shot:hover{transform:translateY(-3px)}}
+.example h3{font-weight:700;font-size:21px;line-height:1.25;margin-top:6px}
+.example p{font-size:17px}
+.example .textlink{font-size:17px}
+.steps{padding:88px 0}
+.steps .grid3{gap:40px}
+.steps h3{font-weight:700;font-size:22px;line-height:1.25}
+.steps p{margin-top:10px}
+#kontakt{background:var(--green);color:#FFFFFF;padding:88px 0}
+#kontakt .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:40px 48px}
+#kontakt img{width:195px;height:260px;flex:0 0 auto;display:block}
+#kontakt .text{flex:999 1 420px;min-width:0}
+#kontakt h2{color:#FFFFFF;max-width:20ch}
+#kontakt p{margin-top:20px;max-width:55ch;color:var(--ongreen)}
+#kontakt .actions{margin-top:28px}
+#kontakt .btn.primary{background:#FFFFFF;color:var(--green)}
+@media (hover:hover){#kontakt .btn.primary:hover{background:var(--sage)}}
+#kontakt .textlink{color:#FFFFFF}
+@media (max-width:900px){.grid3{grid-template-columns:1fr}.examples .grid3{gap:48px}}
+@media (max-width:560px){
+ .hero{padding-top:16px;padding-bottom:72px}
+ .hero .actions .btn{width:100%}
+ .examples,.steps,#kontakt{padding:72px 0}
+ #kontakt .actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Anton Bjerke, hemsidor","url":"https://antonbjerke.se/","email":"kontakt@antonbjerke.se","telephone":"+46761027770","areaServed":["Linköping","Östergötland"],"description":"Enkla hemsidor för små företag i Linköping och Östergötland."}</script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+<header>
+ <div class="wrap">
+  <nav aria-label="Meny">
+   <a href="#exempel">Exempel</a>
+   <a href="#sa-gar-det-till">Så går det till</a>
+   <a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="lang" href="en/" hreflang="en" lang="en" aria-label="In English">EN</a>
+ </div>
+</header>
+<main id="main">
+ <section class="hero">
+  <div class="wrap">
+   <h1>Hemsidor för små företag i Linköping och Östergötland</h1>
+   <p class="intro">Jag heter Anton Bjerke, är en Linköpingskille och pluggar systemvetenskap på LiU. Jag bygger enkla hemsidor till ett rimligt pris. De visar det era kunder letar efter: öppettider, adress, meny eller priser och ett sätt att ringa eller boka.</p>
+   <div class="actions">
+    <a class="btn primary" href="mailto:kontakt@antonbjerke.se">Mejla kontakt@antonbjerke.se</a>
+    <a class="textlink" href="tel:+46761027770">Ring 076-102 77 70</a>
+   </div>
+   <p class="note">Gratis skiss först. Sedan kommer vi på en lösning som passar er.</p>
+  </div>
+ </section>
+
+ <section class="examples" id="exempel">
+  <div class="wrap">
+   <h2>Så kan er sida se ut</h2>
+   <p class="lead">Tre påhittade företag, byggda som riktiga sidor. Öppna dem på mobilen, det är där de flesta av era kunder kommer se er.</p>
+   <div class="grid3">
+    <div class="example">
+     <a class="shot" href="exempel/vreta-brod/" tabindex="-1" aria-hidden="true"><img src="assets/img/exempel-vreta-brod.jpg" alt="" width="800" height="600" loading="lazy"></a>
+     <h3>Bageri och kafé</h3>
+     <p>Öppettider, dagens bröd och karta på en sida.</p>
+     <a class="textlink" href="exempel/vreta-brod/">Öppna Vreta Bröd</a>
+    </div>
+    <div class="example">
+     <a class="shot" href="exempel/salong-ljung/" tabindex="-1" aria-hidden="true"><img src="assets/img/exempel-salong-ljung.jpg" alt="" width="800" height="600" loading="lazy"></a>
+     <h3>Frisör</h3>
+     <p>Prislista, bokning och vägbeskrivning.</p>
+     <a class="textlink" href="exempel/salong-ljung/">Öppna Salong Ljung</a>
+    </div>
+    <div class="example">
+     <a class="shot" href="exempel/kvarnbackens-maleri/" tabindex="-1" aria-hidden="true"><img src="assets/img/exempel-kvarnbackens-maleri.jpg" alt="" width="800" height="600" loading="lazy"></a>
+     <h3>Målerifirma</h3>
+     <p>Tidigare jobb, område och offertformulär.</p>
+     <a class="textlink" href="exempel/kvarnbackens-maleri/">Öppna Kvarnbackens Måleri</a>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="steps" id="sa-gar-det-till">
+  <div class="wrap">
+   <h2>Så går det till</h2>
+   <div class="grid3">
+    <div>
+     <h3>Ni hör av er</h3>
+     <p>Mejla eller ring. Berätta vad ni gör och vad kunderna oftast frågar om.</p>
+    </div>
+    <div>
+     <h3>Ni får en gratis skiss</h3>
+     <p>Jag gör ett förslag på hur er sida kan se ut. Sedan bestämmer ni om ni vill gå vidare.</p>
+    </div>
+    <div>
+     <h3>Sidan går live</h3>
+     <p>Jag lägger upp sidan på er domän och ser till att den syns på Google. Ni äger både domänen och sidan, och ändringar fixar jag när ni behöver dem.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="kontakt">
+  <div class="wrap">
+   <img src="assets/img/anton.jpg" alt="Anton Bjerke" width="195" height="260" loading="lazy">
+   <div class="text">
+    <h2>Vill ni se hur er sida kan se ut?</h2>
+    <p>Det är jag som gör skissen och bygger sidan. Skicka namnet på ert företag, så gör jag en skiss utan kostnad.</p>
+    <div class="actions">
+     <a class="btn primary" href="mailto:kontakt@antonbjerke.se">Mejla kontakt@antonbjerke.se</a>
+     <a class="textlink" href="tel:+46761027770">Ring 076-102 77 70</a>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+</body>
+</html>
