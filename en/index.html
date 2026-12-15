@@ -324,12 +324,12 @@ textarea{min-height:130px;resize:vertical}
     <p>Tell me a little about your business and I will make a proposal for how your site could look. <strong>The sketch is free with no obligation to buy.</strong></p>
     <p>Rather email or call? <a href="mailto:kontakt@antonbjerke.se">kontakt@antonbjerke.se</a> or <a href="tel:+46761027770">+46 76 102 77 70</a>.</p>
    </div>
-   <form action="https://formsubmit.co/kontakt@antonbjerke.se" method="POST">
-    <input type="hidden" name="_subject" value="New free sketch request from antonbjerke.se/en">
-    <input type="hidden" name="_next" value="https://antonbjerke.se/en/thanks/">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <form action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="6ca967c7-ca81-41d6-a159-1e1ebf316829">
+    <input type="hidden" name="subject" value="New free sketch request from antonbjerke.se/en">
+    <input type="hidden" name="from_name" value="antonbjerke.se (EN)">
+    <input type="hidden" name="redirect" value="https://antonbjerke.se/en/thanks/">
+    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="field"><label for="foretag">Business name</label><input id="foretag" name="Företag" required autocomplete="organization"></div>
     <div class="field"><label for="namn">Your name</label><input id="namn" name="Namn" required autocomplete="name"></div>
     <div class="field"><label for="epost">Email</label><input id="epost" name="email" type="email" required autocomplete="email"></div>
@@ -338,7 +338,7 @@ textarea{min-height:130px;resize:vertical}
     <div class="field"><label for="paket">Interested in</label><select id="paket" name="Paket"><option>Not sure yet</option><option>Start</option><option>Plus</option></select></div>
     <div class="field full"><label for="meddelande">What do you do, and what do you want on the site?</label><textarea id="meddelande" name="Meddelande" required></textarea></div>
     <div class="field full"><button class="btn primary" type="submit">Send and get a free sketch</button></div>
-    <p class="formnote">Your details are sent to my inbox through the FormSubmit service and are only used to reply to you.</p>
+    <p class="formnote">Your details are sent to my inbox through the Web3Forms service and are only used to reply to you.</p>
    </form>
   </div>
  </section>
