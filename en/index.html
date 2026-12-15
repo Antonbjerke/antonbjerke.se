@@ -53,7 +53,8 @@ section h2{font-weight:800;font-size:clamp(30px,3.6vw,44px);line-height:1.15;col
 .example img{display:block;width:100%;height:auto;aspect-ratio:4 / 3;object-fit:cover;object-position:top}
 .example a.shot{display:block;transition:transform .2s ease-out}
 @media (hover:hover){.example a.shot:hover{transform:translateY(-3px)}}
-.example h3{font-weight:700;font-size:21px;line-height:1.25;margin-top:6px}
+.example h3{font-weight:700;font-size:21px;line-height:1.25}
+.example a.shot{margin-top:8px}
 .example p{font-size:17px}
 .example .textlink{font-size:17px}
 .steps{padding:88px 0}
@@ -70,7 +71,8 @@ section h2{font-weight:800;font-size:clamp(30px,3.6vw,44px);line-height:1.15;col
 #kontakt .btn.primary{background:#FFFFFF;color:var(--green)}
 @media (hover:hover){#kontakt .btn.primary:hover{background:var(--sage)}}
 #kontakt .textlink{color:#FFFFFF}
-@media (max-width:900px){.grid3{grid-template-columns:1fr}.examples .grid3{gap:48px}}
+@media (min-width:901px){.examples .grid3{row-gap:0}.example{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:12px}}
+@media (max-width:900px){.grid3{grid-template-columns:1fr}.examples .grid3{gap:64px}}
 @media (max-width:560px){
  .hero{padding-top:16px;padding-bottom:72px}
  .hero .actions .btn{width:100%}
@@ -112,21 +114,21 @@ section h2{font-weight:800;font-size:clamp(30px,3.6vw,44px);line-height:1.15;col
    <p class="lead">Three made-up businesses, built as real sites. Open them on your phone, that is where most of your customers will see you. The example sites are in Swedish.</p>
    <div class="grid3">
     <div class="example">
-     <a class="shot" href="../exempel/vreta-brod/" tabindex="-1" aria-hidden="true"><img src="../assets/img/exempel-vreta-brod.jpg" alt="" width="800" height="600" loading="lazy"></a>
      <h3>Bakery and café</h3>
      <p>Opening hours, today's bread and a map on one page.</p>
+     <a class="shot" href="../exempel/vreta-brod/" tabindex="-1" aria-hidden="true"><img src="../assets/img/exempel-vreta-brod.jpg" alt="" width="800" height="600" loading="lazy"></a>
      <a class="textlink" href="../exempel/vreta-brod/">Open Vreta Bröd</a>
     </div>
     <div class="example">
-     <a class="shot" href="../exempel/salong-ljung/" tabindex="-1" aria-hidden="true"><img src="../assets/img/exempel-salong-ljung.jpg" alt="" width="800" height="600" loading="lazy"></a>
      <h3>Hair salon</h3>
      <p>Price list, booking and directions.</p>
+     <a class="shot" href="../exempel/salong-ljung/" tabindex="-1" aria-hidden="true"><img src="../assets/img/exempel-salong-ljung.jpg" alt="" width="800" height="600" loading="lazy"></a>
      <a class="textlink" href="../exempel/salong-ljung/">Open Salong Ljung</a>
     </div>
     <div class="example">
-     <a class="shot" href="../exempel/kvarnbackens-maleri/" tabindex="-1" aria-hidden="true"><img src="../assets/img/exempel-kvarnbackens-maleri.jpg" alt="" width="800" height="600" loading="lazy"></a>
      <h3>Painting company</h3>
      <p>Past jobs, service area and a quote form.</p>
+     <a class="shot" href="../exempel/kvarnbackens-maleri/" tabindex="-1" aria-hidden="true"><img src="../assets/img/exempel-kvarnbackens-maleri.jpg" alt="" width="800" height="600" loading="lazy"></a>
      <a class="textlink" href="../exempel/kvarnbackens-maleri/">Open Kvarnbackens Måleri</a>
     </div>
    </div>
